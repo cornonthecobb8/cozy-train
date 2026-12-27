@@ -1,0 +1,81 @@
+# What everyone on the train says. Change anything you like, save, then click them again. No rebuild needed.
+#
+# One line here = one speech bubble.
+# [bear 1] is his first trip, [bear 2] the next, and so on. Add [bear 4] and he will keep going.
+# [bear after 1] is the small talk he repeats once that trip's story is told.
+# A question starts with ?  and has two answers:   ? Question | First answer =word | Second answer
+# Lines starting with  word:  show only if the first answer was picked,  no word:  only if it was not.
+
+[bear]
+name = Barnaby
+
+[bear 1]
+Excuse me. Is that the sea?
+Oh. That's a parking lot.
+It was very shiny. Easy mistake.
+I've never seen it, you know. The sea. I'm sixty-one.
+My sister lives there. She invites me every winter.
+And every winter, I sleep right through it.
+? This year I set four alarms. Is there... could there be tea? | Pour him a cup =tea | Maybe later
+tea: Oh, that's good. I put some of my honey in. I hope that's allowed.
+no tea: That's all right. The stove is nice to look at.
+I'll just sit here and watch for it.
+You'll tell me if you see it first?
+
+[bear after 1]
+Was that... no. That's a lake.
+Hm-hm-hmmm. Hm-hm.
+Still no sea. I'm not worried.
+I brought her a whole jar of honey. It's half a jar now.
+
+[bear 2]
+I packed a towel. Is that right? People bring towels?
+tea: I keep thinking about that tea, by the way.
+no tea: I found the kettle, by the way. I hope that's all right.
+I've kept all her letters. Eleven winters of them.
+They all end the same way. "The water's cold. Come anyway."
+? What if I knock, and she doesn't know me? | She'll know you =brave | Tell her about the parking lot
+brave: You think so? Well. I do still have the same ears.
+no brave: Ha! Oh, she'd laugh. She has a terrible laugh. I miss it.
+I can smell salt. Can you smell salt?
+...That might be my sandwich.
+
+[bear after 2]
+We're close. I can feel it in my paws.
+I've been practising my knock. Three soft ones.
+Is my sweater on the right way round?
+Eleven winters. That's a lot of sleeping.
+
+[bear 3]
+Oh, hello! I was hoping it would be your train.
+I saw it. I saw the sea.
+It's so big. And it moves! Nobody told me it moves.
+She opened the door before I could knock. She'd been watching for the train.
+brave: You were right. She knew me straight away.
+no brave: I told her about the parking lot. She laughed until she had to sit down.
+We put our feet in. It was freezing. We stayed anyway.
+I brought you something. It's only a shell.
+Hold it to your ear and you can hear it. I checked. Twice.
+I'll put it on the shelf, next to the books.
+tea: And tonight, I'm making the tea.
+no tea: Now then. Can I pour you some tea?
+
+[bear after 3]
+She's visiting in the spring. I'll be awake.
+I only need two alarms now.
+It really does move, you know.
+Listen. The shell. Hear it?
+
+[traveller]
+name = Wren
+Evening.
+He asked me if I was the sea.
+I'm not going anywhere in particular. I just like the windows.
+Don't stay up too late. Or do. I'm not your mother.
+
+[cat]
+name = Soot
+Mrrp.
+Prrrrrr.
+(Soot has seen the sea. Soot was not impressed.)
+(You are being ignored, but fondly.)

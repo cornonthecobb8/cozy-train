@@ -1,0 +1,17 @@
+# built files (they go in Releases)
+*.exe
+dist/
+
+# personal files from versions before ~/.cozy-train
+events/
+station-window/
+settings.txt
+journal.txt
+passengers.txt
+
+stop
+*.new
+
+# early experiments
+old-python/
+station-mockup.html
